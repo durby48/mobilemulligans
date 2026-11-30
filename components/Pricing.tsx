@@ -157,8 +157,8 @@ export function Pricing() {
         </div>
 
         <p className="mt-6 text-center text-sm text-dark-teal/55">
-          Pricing shown is a placeholder starting point and may vary by travel distance,
-          season, and event needs.
+          Starting rates shown. Final pricing may vary by travel distance, season, and
+          event needs.
         </p>
       </div>
     </section>

@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: "Mobile Mulligans",
   domain: "mobilemulligans.net",
-  url: "https://mobilemulligans.net",
+  url: "https://www.mobilemulligans.net",
   tagline: "We Bring the Golf Simulator to You",
   description:
     "Premium mobile golf simulator rentals for parties, corporate events, weddings, fundraisers, and private gatherings. We bring the course to you.",

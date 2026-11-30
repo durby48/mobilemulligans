@@ -56,23 +56,23 @@ export function Waitlist() {
         <div className="mx-auto max-w-2xl text-center">
           <span className="inline-flex items-center gap-2 rounded-full border border-dark-teal/30 bg-dark-teal/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-dark-teal">
             <MapPinIcon className="h-4 w-4" />
-            Coming to Kansas City — Summer 2026
+            Now Booking Across Kansas City
           </span>
 
           <h2 className="mt-6 font-display text-3xl font-semibold leading-tight text-dark-teal sm:text-4xl">
-            Join the Wishlist
+            Join the List
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-lg leading-relaxed text-dark-teal/80">
-            Mobile Mulligans is bringing premium mobile golf simulator experiences to
-            the greater Kansas City metro area in summer 2026. Add your email and be
-            the first to know when we tee off.
+            Mobile Mulligans brings premium mobile golf simulator experiences to the
+            greater Kansas City metro area. Add your email for early-bird pricing,
+            open dates, and new league announcements.
           </p>
 
           <div className="mx-auto mt-6 flex max-w-xl items-start justify-center gap-3 rounded-xl border border-dark-teal/25 bg-dark-teal px-5 py-4 text-left text-cream">
             <TrophyIcon className="mt-0.5 h-6 w-6 shrink-0 text-gold" />
             <p className="text-sm sm:text-base">
               <span className="font-semibold text-gold">Early-bird offer:</span> the
-              first <span className="font-semibold">100 wishlisters</span> and first{" "}
+              first <span className="font-semibold">100 sign-ups</span> and first{" "}
               <span className="font-semibold">10 event bookers</span> get{" "}
               <span className="font-semibold text-gold">20% off</span> their first event.
             </p>
@@ -120,7 +120,7 @@ export function Waitlist() {
                 disabled={status === "submitting"}
                 className="shrink-0 rounded-xl bg-dark-teal px-6 py-3 text-base font-semibold text-cream shadow-sm transition hover:bg-[#16292a] disabled:cursor-not-allowed disabled:opacity-60"
               >
-                {status === "submitting" ? "Joining..." : "Join the Wishlist"}
+                {status === "submitting" ? "Joining..." : "Join the List"}
               </button>
             </form>
           )}
@@ -132,7 +132,7 @@ export function Waitlist() {
           )}
 
           <p className="mt-4 text-xs text-dark-teal/65">
-            No spam — just a heads-up when we launch in Kansas City.
+            No spam — just open dates, deals, and league news.
           </p>
         </div>
       </div>
