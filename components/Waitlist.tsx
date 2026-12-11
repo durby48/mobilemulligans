@@ -63,7 +63,7 @@ export function Waitlist() {
             Join the List
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-lg leading-relaxed text-dark-teal/80">
-            Mobile Mulligans brings premium mobile golf simulator experiences to the
+            FreeRange brings premium mobile golf simulator experiences to the
             greater Kansas City metro area. Add your email for early-bird pricing,
             open dates, and new league announcements.
           </p>
@@ -118,7 +118,7 @@ export function Waitlist() {
               <button
                 type="submit"
                 disabled={status === "submitting"}
-                className="shrink-0 rounded-xl bg-dark-teal px-6 py-3 text-base font-semibold text-cream shadow-sm transition hover:bg-[#16292a] disabled:cursor-not-allowed disabled:opacity-60"
+                className="shrink-0 rounded-xl bg-dark-teal px-6 py-3 text-base font-semibold text-cream shadow-sm transition hover:bg-[#14271d] disabled:cursor-not-allowed disabled:opacity-60"
               >
                 {status === "submitting" ? "Joining..." : "Join the List"}
               </button>

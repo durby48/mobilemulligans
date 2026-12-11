@@ -20,12 +20,12 @@ export function About() {
     <section id="about" className="py-20 sm:py-28">
       <div className="container-px grid gap-12 lg:grid-cols-2 lg:gap-16">
         <div>
-          <span className="eyebrow">About Mobile Mulligans</span>
+          <span className="eyebrow">About FreeRange</span>
           <h2 className="section-heading mt-3">
             The golf experience that comes to your front door
           </h2>
           <p className="mt-5 text-lg leading-relaxed text-dark-teal/75">
-            Mobile Mulligans transforms any space into a premium golf destination. We pack
+            FreeRange transforms any space into a premium golf destination. We pack
             a high-end simulator, screen, turf, and everything else into a clean, modern
             setup and bring it straight to your event.
           </p>

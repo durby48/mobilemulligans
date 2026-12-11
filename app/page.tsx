@@ -15,12 +15,21 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   name: siteConfig.name,
+  alternateName: ["FreeRange Mobile Golf Simulator", "Mobile Mulligans"],
+  logo: `${siteConfig.url}/logo.svg`,
+  image: `${siteConfig.url}/opengraph-image`,
   description: siteConfig.description,
   url: siteConfig.url,
   email: siteConfig.email,
   telephone: siteConfig.phone,
   priceRange: "$$",
-  areaServed: siteConfig.serviceArea,
+  areaServed: { "@type": "City", name: "Kansas City" },
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Kansas City",
+    addressRegion: "MO",
+    addressCountry: "US",
+  },
 };
 
 export default function HomePage() {

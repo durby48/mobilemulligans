@@ -42,7 +42,7 @@ export function Events() {
           <h2 className="section-heading mt-3">Perfect for nearly any occasion</h2>
           <p className="mt-4 text-lg text-dark-teal/70">
             If people are gathering, we can bring the golf. Here are just a few of the events
-            Mobile Mulligans loves to host.
+            FreeRange loves to host.
           </p>
         </div>
 

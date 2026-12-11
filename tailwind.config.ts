@@ -8,19 +8,19 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        cream: "#F4E8D5",
-        tan: "#D8C1A0",
-        gold: "#A78B63",
-        sage: "#4C7B72",
-        "dark-teal": "#1F3A3B",
+        cream: "#F3EFE6",
+        tan: "#D9C7A4",
+        gold: "#A9844F",
+        sage: "#4F7A5C",
+        "dark-teal": "#1E3A2B",
       },
       fontFamily: {
         sans: ["var(--font-inter)", "system-ui", "sans-serif"],
         display: ["var(--font-fraunces)", "Georgia", "serif"],
       },
       boxShadow: {
-        card: "0 10px 40px -12px rgba(31, 58, 59, 0.18)",
-        "card-hover": "0 20px 50px -12px rgba(31, 58, 59, 0.28)",
+        card: "0 10px 40px -12px rgba(30, 58, 43, 0.18)",
+        "card-hover": "0 20px 50px -12px rgba(30, 58, 43, 0.28)",
       },
       borderRadius: {
         xl2: "1.25rem",

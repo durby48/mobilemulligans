@@ -18,8 +18,8 @@ export default function OpengraphImage() {
           flexDirection: "column",
           justifyContent: "center",
           padding: "80px",
-          background: "linear-gradient(135deg, #1F3A3B 0%, #142627 100%)",
-          color: "#F4E8D5",
+          background: "linear-gradient(135deg, #1E3A2B 0%, #14271D 100%)",
+          color: "#F3EFE6",
           fontFamily: "serif",
         }}
       >
@@ -29,19 +29,20 @@ export default function OpengraphImage() {
             fontSize: 26,
             letterSpacing: 6,
             textTransform: "uppercase",
-            color: "#A78B63",
+            color: "#A9844F",
           }}
         >
           Premium Mobile Golf Experiences
         </div>
-        <div style={{ display: "flex", fontSize: 96, fontWeight: 700, marginTop: 24 }}>
-          {siteConfig.name}
+        <div style={{ display: "flex", fontSize: 110, fontWeight: 800, marginTop: 24, letterSpacing: 4 }}>
+          <span>FREE</span>
+          <span style={{ color: "#A9844F" }}>RANGE</span>
         </div>
-        <div style={{ display: "flex", fontSize: 44, marginTop: 16, color: "#A78B63" }}>
+        <div style={{ display: "flex", fontSize: 44, marginTop: 16, color: "#A9844F" }}>
           We Bring the Golf Simulator to You
         </div>
         <div style={{ display: "flex", fontSize: 28, marginTop: 48, opacity: 0.8 }}>
-          Parties · Corporate Events · Weddings · Fundraisers — Kansas City
+          Parties · Corporate Events · Weddings · Fundraisers · Kansas City
         </div>
       </div>
     ),

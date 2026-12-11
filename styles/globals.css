@@ -3,11 +3,11 @@
 @tailwind utilities;
 
 :root {
-  --color-cream: #f4e8d5;
-  --color-tan: #d8c1a0;
-  --color-gold: #a78b63;
-  --color-sage: #4c7b72;
-  --color-dark-teal: #1f3a3b;
+  --color-cream: #f3efe6;
+  --color-tan: #d9c7a4;
+  --color-gold: #a9844f;
+  --color-sage: #4f7a5c;
+  --color-dark-teal: #1e3a2b;
 }
 
 html {
@@ -58,6 +58,6 @@ body {
 
 /* Custom golf-dimple texture used as a subtle accent */
 .dimple-bg {
-  background-image: radial-gradient(rgba(31, 58, 59, 0.06) 1.2px, transparent 1.3px);
+  background-image: radial-gradient(rgba(30, 58, 43, 0.06) 1.2px, transparent 1.3px);
   background-size: 18px 18px;
 }

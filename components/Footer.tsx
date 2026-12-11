@@ -5,7 +5,14 @@ const socials = [
   { label: "Instagram", href: siteConfig.social.instagram },
   { label: "Facebook", href: siteConfig.social.facebook },
   { label: "TikTok", href: siteConfig.social.tiktok },
-];
+].filter((s) => {
+  // Hide placeholder links (bare platform homepages) until real profiles exist.
+  try {
+    return new URL(s.href).pathname.replace(/\//g, "") !== "";
+  } catch {
+    return false;
+  }
+});
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -18,7 +25,7 @@ export function Footer() {
             <div className="flex items-center gap-3">
               <Logo variant="badge" onDark className="h-11 w-11" />
               <span className="font-display text-xl font-semibold text-cream">
-                Mobile Mulligans
+                Free<span className="text-gold">Range</span>
               </span>
             </div>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-cream/60">
@@ -76,9 +83,14 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-cream/10 pt-6 text-xs text-cream/50 sm:flex-row">
           <p>
-            &copy; {year} Mobile Mulligans. All rights reserved.
+            &copy; {year} FreeRange Mobile Golf Simulator (formerly Mobile Mulligans). All rights reserved.
           </p>
-          <p>Built for golf lovers &middot; {siteConfig.domain}</p>
+          <p>
+            Built for golf lovers &middot;{" "}
+            <a href="/login" className="hover:text-gold">
+              Employee Login
+            </a>
+          </p>
         </div>
       </div>
     </footer>

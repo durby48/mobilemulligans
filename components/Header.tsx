@@ -32,11 +32,11 @@ export function Header() {
       }`}
     >
       <div className="container-px flex h-16 items-center justify-between sm:h-20">
-        <a href="#top" className="flex items-center gap-3" aria-label={`${siteConfig.name} home`}>
+        <a href="#top" className="flex items-center gap-2" aria-label={`${siteConfig.name} home`}>
           <Logo variant="badge" onDark className="h-10 w-10 sm:h-12 sm:w-12" />
           <span className="flex flex-col leading-none">
             <span className="font-display text-lg font-semibold text-cream sm:text-xl">
-              Mobile Mulligans
+              Free<span className="text-gold">Range</span>
             </span>
             <span className="hidden text-[0.65rem] uppercase tracking-[0.25em] text-gold sm:block">
               Mobile Golf Simulator
@@ -54,12 +54,6 @@ export function Header() {
               {link.label}
             </a>
           ))}
-          <a
-            href="/login"
-            className="inline-flex items-center rounded-full border border-gold/50 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.15em] text-gold transition-colors hover:bg-gold hover:text-dark-teal"
-          >
-            Employee Login
-          </a>
           <a href="#contact" className="btn-primary">
             Book an Event
           </a>
@@ -91,13 +85,6 @@ export function Header() {
               {link.label}
             </a>
           ))}
-          <a
-            href="/login"
-            onClick={() => setOpen(false)}
-            className="mt-2 rounded-lg border border-gold/40 px-3 py-3 text-base font-semibold text-gold transition-colors hover:bg-gold/10"
-          >
-            Employee Login
-          </a>
           <a
             href="#contact"
             onClick={() => setOpen(false)}

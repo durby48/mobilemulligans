@@ -31,7 +31,11 @@ export const metadata: Metadata = {
     "wedding golf simulator",
     "fundraiser golf simulator",
     "party golf simulator",
+    "FreeRange",
+    "FreeRange golf",
     "Mobile Mulligans",
+    "golf simulator rental Kansas City",
+    "Kansas City golf simulator",
   ],
   authors: [{ name: siteConfig.name }],
   creator: siteConfig.name,
@@ -62,7 +66,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#1F3A3B",
+  themeColor: "#1E3A2B",
   width: "device-width",
   initialScale: 1,
 };
