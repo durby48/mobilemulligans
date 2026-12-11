@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="FreeRange">
-  <rect width="120" height="120" rx="24" fill="#F3EFE6"/>
-  <g font-family="Georgia, 'Times New Roman', serif" font-weight="700">
-    <text x="14" y="96" font-size="104" fill="#1E3A2B">F</text>
-    <text x="50" y="100" font-size="92" fill="#A9844F">R</text>
-  </g>
-  <line x1="76" y1="78" x2="76" y2="56" stroke="#1E3A2B" stroke-width="2"/>
-  <path d="M76 56 L86 59.5 L76 63 Z" fill="#1E3A2B"/>
-</svg>

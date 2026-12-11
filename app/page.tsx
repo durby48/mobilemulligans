@@ -16,7 +16,7 @@ const jsonLd = {
   "@type": "LocalBusiness",
   name: siteConfig.name,
   alternateName: ["FreeRange Mobile Golf Simulator", "Mobile Mulligans"],
-  logo: `${siteConfig.url}/logo.svg`,
+  logo: `${siteConfig.url}/brand/freerange-logo.png`,
   image: `${siteConfig.url}/opengraph-image`,
   description: siteConfig.description,
   url: siteConfig.url,

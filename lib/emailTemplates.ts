@@ -39,7 +39,7 @@ const SCHED_NOUN = IS_DC ? "job" : "event";
 const BRAND = {
   accent: IS_DC ? "#1f6f8b" : "#c9a227",
   accentDark: IS_DC ? "#16505f" : "#9e7d18",
-  logoUrl: `${siteConfig.url}${IS_DC ? "/logo.png" : "/logo.svg"}`,
+  logoUrl: `${siteConfig.url}${IS_DC ? "/logo.png" : "/brand/freerange-logo.png"}`,
   reviewUrl: process.env.REVIEW_URL || siteConfig.reviewUrl,
 };
 
