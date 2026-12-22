@@ -1,10 +1,11 @@
 export const siteConfig = {
   name: "FreeRange",
-  domain: "mobilemulligans.net",
-  url: "https://www.mobilemulligans.net",
+  domain: "freerangegolfsim.com",
+  url: "https://www.freerangegolfsim.com",
   tagline: "We Bring the Golf Simulator to You",
   description:
     "Premium mobile golf simulator rentals in Kansas City for parties, corporate events, weddings, fundraisers, and private gatherings. We bring the course to you.",
+  // Email still lives on the old domain; freerangegolfsim.com has no mail set up yet.
   email: "info@mobilemulligans.net",
   phone: "816-274-2415",
   serviceArea: "Serving the greater Kansas City metro area & surrounding communities",

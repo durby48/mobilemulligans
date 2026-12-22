@@ -24,7 +24,7 @@ export async function sendNotificationEmail({ subject, html, replyTo }: SendArgs
   const to = process.env.NOTIFICATION_TO || siteConfig.email;
   const from =
     process.env.NOTIFICATION_FROM ||
-    `${siteConfig.name} <notifications@${siteConfig.domain}>`;
+    `${siteConfig.name} <notifications@${siteConfig.email.split("@")[1]}>`;
 
   if (!apiKey) {
     console.warn("RESEND_API_KEY not set — skipping notification email.");
@@ -75,7 +75,7 @@ export async function sendReceiptEmail(
 ): Promise<{ ok: boolean; error?: string }> {
   const apiKey = process.env.RESEND_API_KEY;
   const from =
-    process.env.NOTIFICATION_FROM || `${siteConfig.name} <notifications@${siteConfig.domain}>`;
+    process.env.NOTIFICATION_FROM || `${siteConfig.name} <notifications@${siteConfig.email.split("@")[1]}>`;
   if (!apiKey) return { ok: false, error: "email not configured (RESEND_API_KEY not set)" };
 
   try {
