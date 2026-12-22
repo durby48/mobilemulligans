@@ -13,7 +13,7 @@ type Plan = {
 const plans: Plan[] = [
   {
     name: "Backyard Birdie",
-    price: "$499",
+    price: "$799",
     cadence: "starting / 3 hours",
     description: "Birthdays, grad parties, and backyard get-togethers.",
     features: [
@@ -26,7 +26,7 @@ const plans: Plan[] = [
   },
   {
     name: "Corporate Classic",
-    price: "$899",
+    price: "$999",
     cadence: "starting / 4 hours",
     description: "Impress clients and reward teams with a polished, branded experience.",
     features: [
@@ -41,7 +41,7 @@ const plans: Plan[] = [
   },
   {
     name: "The Charity Open",
-    price: "$799",
+    price: "$899",
     cadence: "starting / 4 hours",
     description: "Weddings, receptions, fundraisers, and charity events for large groups.",
     features: [
